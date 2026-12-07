@@ -81,11 +81,11 @@ b { font-weight: 700; }
   padding: 0 var(--marge);
   font-weight: 500;
 }
-.tete-marques { grid-column: 1 / span 5; display: flex; align-items: center; gap: 0.7rem; }
+.tete-marques { grid-column: 1 / span 5; grid-row: 1; display: flex; align-items: center; gap: 0.7rem; }
 .tete-db { width: 2.1rem; height: 2.1rem; }
 .tete-fois { color: var(--pale); }
-.tete-quoi { grid-column: 6 / span 3; }
-.tete-date { grid-column: 9 / span 4; justify-self: end; color: var(--gris); }
+.tete-quoi { grid-column: 1 / -1; grid-row: 1; justify-self: center; text-align: center; }
+.tete-date { grid-column: 9 / span 4; grid-row: 1; justify-self: end; color: var(--gris); }
 
 /* ───────── Grille ───────── */
 
@@ -346,7 +346,6 @@ img.zoom:focus-visible { outline: 2px solid var(--encre); outline-offset: 3px; }
   html { font-size: clamp(12.5px, 10.2px + 0.588vw, 15.5px); }
   .rang-gauche { grid-column: 1 / span 4; }
   .rang-droite { grid-column: 5 / span 8; }
-  .tete-quoi { grid-column: 6 / span 3; }
 }
 
 @media (max-width: 620px) {
